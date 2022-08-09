@@ -1,1 +1,1 @@
-Horror Core를 설명합니다.
+.
