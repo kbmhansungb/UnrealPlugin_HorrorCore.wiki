@@ -1,1 +1,1 @@
-Welcome to the UnrealPlugin_HorrorCore wiki!
+Horror Core를 설명합니다.
